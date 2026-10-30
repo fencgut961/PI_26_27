@@ -5,7 +5,7 @@
 **Modalidad:** Trabajo cooperativo en equipos.  
 **Herramientas principales:** Draw.io · Packet Tracer · Excalidraw.
 
-## 🎯 1. Objetivo del taller
+## 🎯 Objetivo del taller
 
 En este taller vais a trabajar como un equipo técnico encargado de definir y diseñar una solución tecnológica para resolver un problema concreto.
 
@@ -13,7 +13,7 @@ El objetivo no es desarrollar todavía la solución, sino determinar **qué debe
 
 Cada equipo deberá:
 
-- Elegir un problema diferente, sin necesidad de utilizar el proyecto del Taller 1.
+- Elegir un problema diferente.
 - Definir los requisitos funcionales y no funcionales.
 - Priorizar los requisitos y delimitar el alcance de una primera versión.
 - Diseñar la arquitectura o infraestructura de la solución.
@@ -21,7 +21,7 @@ Cada equipo deberá:
 - Estimar los recursos y costes necesarios.
 - Analizar los riesgos y la viabilidad de la propuesta.
 
-## 🧩 2. Punto de partida: elegid un problema tecnológico (10 min)
+## 🧩 Punto de partida: elegid un problema tecnológico (10 min)
 
 Formad equipos y seleccionad un problema que pueda resolverse mediante una aplicación, un sistema informático, una infraestructura tecnológica o una combinación de estos elementos.
 
@@ -50,11 +50,11 @@ Antes de comenzar el diseño, responded:
 
 No dediquéis tiempo a investigar el mercado ni a comparar productos comerciales. En este taller, el objetivo es pasar rápidamente del problema al análisis y diseño técnico.
 
-## 📋 3. Fase 1. Requisitos funcionales y no funcionales (25 min)
+## 📋 Fase 1. Requisitos funcionales y no funcionales (25 min)
 
 Antes de elegir tecnologías, debéis definir qué necesita la solución y qué condiciones deberá cumplir.
 
-### 3.1. Requisitos funcionales
+### Requisitos funcionales
 
 Describen **qué debe hacer el sistema**: las funcionalidades, operaciones o servicios que ofrecerá.
 
@@ -69,7 +69,7 @@ Ejemplos:
 
 Cada requisito debe describir una necesidad concreta. Evitad expresiones vagas como «la aplicación tendrá muchas funcionalidades» o «el sistema será fácil de utilizar».
 
-### 3.2. Requisitos no funcionales
+### Requisitos no funcionales
 
 Describen **cómo debe funcionar la solución y qué condiciones de calidad debe cumplir**.
 
@@ -90,7 +90,7 @@ Siempre que sea posible, definid condiciones comprobables.
 
 Por ejemplo, en lugar de «el sistema debe ser rápido», podéis proponer que las consultas habituales respondan en menos de dos segundos bajo una carga de uso determinada.
 
-### 3.3. Clasificación y priorización mediante MoSCoW
+### Clasificación y priorización mediante MoSCoW
 
 Clasificad los requisitos según su importancia para la primera versión.
 
@@ -114,7 +114,7 @@ Podéis utilizar una tabla como esta:
 
 Los ejemplos son orientativos. Adaptadlos a vuestro problema y justificad las prioridades cuando no resulten evidentes.
 
-### 3.4. Delimitación del alcance
+### Delimitación del alcance
 
 Definid qué incluirá la primera versión de la solución y qué quedará fuera.
 
@@ -126,13 +126,13 @@ Responded:
 
 **Resultado de la fase:** requisitos identificados, priorizados y un alcance inicial claramente delimitado.
 
-## 🏗️ 4. Fase 2. Diseño de la solución tecnológica (40 min)
+## 🏗️ Fase 2. Diseño de la solución tecnológica (40 min)
 
 Ahora debéis representar cómo se estructurará técnicamente la solución y cómo se relacionarán sus componentes.
 
 El diseño dependerá de la naturaleza del problema. No todos los proyectos necesitan una aplicación web, una base de datos, una red compleja o servicios cloud.
 
-### 4.1. Identificad los componentes
+### Identificad los componentes
 
 Determinad qué elementos necesita vuestra solución. Según el proyecto, pueden ser:
 
@@ -148,7 +148,7 @@ Determinad qué elementos necesita vuestra solución. Según el proyecto, pueden
 
 No añadáis componentes simplemente por hacer el diseño más complejo. Cada elemento debe responder a una necesidad o requisito.
 
-### 4.2. Elegid la representación técnica adecuada
+### Elegid la representación técnica adecuada
 
 Utilizad una o varias de las siguientes herramientas, según lo que necesitéis explicar.
 
@@ -190,7 +190,7 @@ Adecuado para realizar esquemas rápidos y explicar ideas técnicas de forma vis
 
 Podéis utilizar otra representación complementaria si resulta necesaria, pero estas serán las herramientas de referencia del taller.
 
-### 4.3. Elaborad el diseño
+### Elaborad el diseño
 
 Cada equipo deberá producir una representación técnica que permita comprender la solución propuesta.
 
@@ -211,11 +211,11 @@ No es necesario desarrollar código, configurar una infraestructura completa ni 
 
 **Resultado de la fase:** un diseño técnico comprensible y coherente con los requisitos definidos.
 
-## 💻 5. Fase 3. Recursos, infraestructura y presupuesto (20 min)
+## 💻 Fase 3. Recursos, infraestructura y presupuesto (20 min)
 
 Una vez diseñado el sistema, identificad los recursos necesarios para desarrollarlo, implantarlo y mantenerlo.
 
-### 5.1. Identificación de recursos
+### Identificación de recursos
 
 Considerad los elementos que realmente necesita vuestro proyecto:
 
@@ -231,7 +231,7 @@ Considerad los elementos que realmente necesita vuestro proyecto:
 
 Distinguid entre recursos disponibles, recursos que habría que adquirir y servicios que se contratarían.
 
-### 5.2. CAPEX y OPEX
+### CAPEX y OPEX
 
 **CAPEX (Capital Expenditure): inversión en activos.**
 
@@ -260,7 +260,7 @@ La diferencia fundamental es que CAPEX se relaciona habitualmente con la inversi
 
 Una solución basada en servicios cloud puede reducir la necesidad de comprar equipos, pero seguir generando gastos recurrentes.
 
-### 5.3. Estimación de costes
+### Estimación de costes
 
 Completad una tabla con los recursos principales.
 
@@ -277,13 +277,13 @@ Indicad también qué recursos podrían condicionar el proyecto por su coste, di
 
 **Resultado de la fase:** inventario de recursos y estimación inicial de los costes relevantes.
 
-## ⚠️ 6. Fase 4. Riesgos y viabilidad técnica (15 min)
+## ⚠️ Fase 4. Riesgos y viabilidad técnica (15 min)
 
 Un diseño puede ser correcto sobre el papel y, aun así, presentar dificultades durante su desarrollo o implantación.
 
 Identificad al menos tres riesgos que puedan afectar a vuestra solución.
 
-### 6.1. Matriz de riesgos
+### Matriz de riesgos
 
 | Riesgo | Probabilidad | Impacto | Medida preventiva o contingencia |
 |---|---|---|---|
@@ -295,7 +295,7 @@ Son ejemplos orientativos. Identificad riesgos específicos del diseño de vuest
 
 La **prevención** busca reducir la probabilidad de que ocurra un problema. La **contingencia** establece qué hacer si finalmente sucede.
 
-### 6.2. Valoración de la viabilidad
+### Valoración de la viabilidad
 
 Responded brevemente a las siguientes preguntas:
 
@@ -308,7 +308,7 @@ Concluid si la propuesta es viable, viable con condiciones o necesita modificaci
 
 No se trata de realizar un estudio exhaustivo, sino de identificar los principales condicionantes y justificar vuestra decisión.
 
-## ✅ 7. Fase 5. Revisión del diseño y cierre (10 min)
+## ✅ Fase 5. Revisión del diseño y cierre (10 min)
 
 Antes de finalizar, revisad el trabajo con una perspectiva técnica.
 
@@ -327,7 +327,7 @@ Comprobad que:
 
 Si encontráis contradicciones, corregidlas antes de finalizar.
 
-## ⏱️ 8. Distribución del tiempo
+## ⏱️ Distribución del tiempo
 
 | Fase | Actividad | Tiempo |
 |---|---|---:|
@@ -339,7 +339,7 @@ Si encontráis contradicciones, corregidlas antes de finalizar.
 | 6 | Revisión y cierre | 10 min |
 | **Total** | | **120 min** |
 
-## 🎤 9. Puesta en común y exposición final
+## 🎤 Puesta en común y exposición final
 
 **Duración:** Máximo 5 minutos por equipo.
 
@@ -358,10 +358,15 @@ No es necesario preparar una presentación adicional ni entregar documentación.
 
 ---
 
-## 🏁 Reto final
+## 🏁 Preguntas
 
-Imaginad que otro equipo debe implementar vuestra propuesta sin haber participado en su diseño.
+Tras la exposición, preguntad al resto de equipos:
 
-¿Podría entender qué debe hacer el sistema, qué requisitos debe cumplir, cómo se relacionan sus componentes y qué recursos necesita?
+- ¿Con la información que os hemos proporcionado, seríais capaces de desarrollar nuestra solución?
+- ¿Tenéis claros los pasos que habría que seguir?
+- ¿Os falta información para poder llevarla a cabo?
+- ¿Hay algún aspecto que no hayamos explicado suficientemente?
+- ¿Qué necesitaríais saber para poder desarrollar la solución por vuestra cuenta?
 
-El objetivo es transformar un problema en una **propuesta técnica inicial, estructurada, justificada y viable**.
+El objetivo es comprobar si, con lo que habéis explicado, **otro equipo sería capaz de desarrollar vuestra solución sin necesidad de información adicional**.
+
