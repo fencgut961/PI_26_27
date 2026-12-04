@@ -21,5 +21,3 @@
 
 ---
 
-## 📌 Resumen de Aplicación Pedagógica
-La memoria de Jesús Carlos Mora Mesa satisface de forma completa los **8 Criterios de Evaluación del RA3**, alcanzando el **Nivel 3 (Excelente)** en la rúbrica de Moodle al combinar la planificación rigurosa con la automatización práctica del despliegue y la gestión de riesgos.
