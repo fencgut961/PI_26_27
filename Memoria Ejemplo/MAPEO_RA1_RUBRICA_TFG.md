@@ -2,7 +2,7 @@
 
 > **Módulo Profesional:** Proyecto Intermodular / Proyecto Integrado (DAM / DAW / ASIR)  
 > **Resultado de Aprendizaje:** RA1 — Estudio del entorno productivo empresarial y demandas del mercado  
-> **Fuente de Referencia:** [`2_Memoria.pdf`](https://github.com/fencgut961/PI_26_27/tree/main/Memoria%20Ejemplo)  
+> **Fuente de Referencia:** [`2_Memoria.pdf`](https://github.com/fencgut961/PI_26_27/blob/main/Memoria%20Ejemplo/2_Memoria.pdf)  
 
 ---
 
