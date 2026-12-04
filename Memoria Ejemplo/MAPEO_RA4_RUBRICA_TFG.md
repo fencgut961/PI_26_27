@@ -19,9 +19,3 @@
 | **CE.g: Cumplimiento del pliego de condiciones** | Diseña un sistema de auditoría y trazabilidad riguroso (*matriz de trazabilidad de requisitos, verificación de pliego técnico/administrativo, auditorías de entregables, etc.*). | Capítulo 2 (2.5); Capítulo 4 (4.1, 4.3, 4.4, 4.5) | Auditoría y verificación final del cumplimiento de los requisitos del proyecto (despliegue en AWS EKS, aislamiento de red VPC con subredes públicas/privadas y alta disponibilidad). |
 
 ---
-
-### 📌 Resumen de Cobertura Pedagógica del RA4
-
-1. **Control de Calidad y DevSecOps (CE.a, CE.b):** Se garantiza mediante la combinación de integración continua (GitHub Actions), análisis estático de código y escaneo de vulnerabilidades con Trivy.
-2. **Gestión de Incidencias y Cambios (CE.c, CE.d, CE.e):** Se canaliza mediante la metodología Gitflow (ramas `feature` y `hotfix`), auditoría de Pull Requests y trazabilidad completa de commits en un repositorio único (Monorepo).
-3. **Evaluación de Usuarios y Verificación del Pliego (CE.f, CE.g):** Se valida a través del panel de administración de Portainer y la verificación en vivo de la infraestructura en la nube de AWS EKS.
