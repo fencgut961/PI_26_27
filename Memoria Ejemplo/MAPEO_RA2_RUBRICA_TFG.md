@@ -2,7 +2,7 @@
 
 > **Módulo Profesional:** Proyecto Intermodular / Proyecto Integrado (DAM / DAW / ASIR)  
 > **Resultado de Aprendizaje:** RA2 - Diseña proyectos relacionados con las competencias expresadas en el título, desarrollando explícitamente las fases que lo componen.  
-> **Fuente de Referencia:** [`2_Memoria.pdf`](https://github.com/fencgut961/PI_26_27/tree/main/Memoria%20Ejemplo)  
+> **Fuente de Referencia:** [`2_Memoria.pdf`](https://github.com/fencgut961/PI_26_27/blob/main/Memoria%20Ejemplo/2_Memoria.pdf)
 
 ---
 
