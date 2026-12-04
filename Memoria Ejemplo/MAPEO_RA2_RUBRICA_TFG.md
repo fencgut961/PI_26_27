@@ -21,12 +21,3 @@
 | **CE.i: Control y garantía de calidad** | Establece un plan de calidad integral (estándares ISO/IEC, pruebas funcionales/de estrés, matriz de riesgos, plan de contingencia, etc.) adaptado al proyecto. | Capítulo 3 (3.3, 3.4); Capítulo 4 (4.4.3) | Define controles de calidad estrictos: revisión de código mediante Pull Requests, escaneo de seguridad de contenedores con Trivy (DevSecOps) y alta disponibilidad con Managed Node Groups. |
 
 ---
-
-## 📌 Resumen de Aplicación Pedagógica
-
-La memoria de Jesús Carlos Mora Mesa (`2_Memoria_TFG_JesusMoraMesa.pdf`) satisface plenamente las exigencias del **RA2 (Diseño, Arquitectura y Viabilidad)** alcanzando el **Nivel 3 (Excelente / 10.0)** en la rúbrica de Moodle:
-
-1. **Investigación y Viabilidad (CE.a, CE.b):** Analiza el estado del arte de la contenerización frente a la virtualización tradicional y justifica la viabilidad del stack tecnológico elegido.
-2. **Planificación, Alcance y Actividades (CE.c, CE.d, CE.e):** Estructura el trabajo por fases claras (desarrollo, CI/CD, IaC, Cloud), fijando un alcance acotado en arquitectura Monorepo.
-3. **Recursos, Presupuesto y Documentación (CE.f, CE.g, CE.h):** Cuantifica los perfiles del equipo, calcula los costes operativos (*OPEX/FinOps*) en AWS y aporta diagramas completos de red y arquitectura.
-4. **Garantía de Calidad (CE.i):** Garantiza la calidad técnica mediante validación automatizada de código, análisis de seguridad DevSecOps y estrategias de alta disponibilidad.
